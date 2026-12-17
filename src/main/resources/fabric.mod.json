@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "containeresp",
+  "version": "${version}",
+  "name": "Container ESP",
+  "description": "Highlights nearby containers in permitted worlds.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.example.containeresp.ContainerEspClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.2",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}
